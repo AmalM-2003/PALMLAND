@@ -1,5 +1,5 @@
 
-import Home from './Pages/HomePage'
+import Home from './pages/HomePage'
 
 const App = () => {
   return (
