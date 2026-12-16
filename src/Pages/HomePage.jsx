@@ -1,9 +1,13 @@
 import React from "react";
 import Navbar from "../components/NavBar";
+
 import HeroSection from "../components/home/HeroSection";
 import LifestyleCollections from "../components/home/LifestyleCollections";
-import ResidencesGrid from "../components/home/ResidencesGrid";
+import RoomRateSection from "../components/home/RoomRateSection";
+import RoomGallerySection from "../components/home/RoomGallerySection";
 import ExperienceSection from "../components/home/ExperienceSection";
+
+
 import Footer from "../components/Footer";
 
 const HomePage = () => {
@@ -12,7 +16,8 @@ const HomePage = () => {
       <Navbar />
       <HeroSection />
       <LifestyleCollections />
-      <ResidencesGrid />
+      <RoomRateSection />
+      <RoomGallerySection />
       <ExperienceSection />
       <Footer />
     </div>

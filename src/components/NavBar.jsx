@@ -31,7 +31,7 @@ const Navbar = () => {
           </span>
         </a>
 
-        <nav className="relative z-10 hidden md:flex items-center gap-1 bg-white/70 backdrop-blur-md border border-emerald-900/10 rounded-full p-1 shadow-inner shadow-emerald-950/5">
+        {/* <nav className="relative z-10 hidden md:flex items-center gap-1 bg-white/70 backdrop-blur-md border border-emerald-900/10 rounded-full p-1 shadow-inner shadow-emerald-950/5">
           {NAV_LINKS.map((link) => {
             const isActive = active === link.label;
             return (
@@ -49,14 +49,14 @@ const Navbar = () => {
               </a>
             );
           })}
-        </nav>
+        </nav> */}
 
         <div className="relative z-10 hidden md:flex items-center gap-2">
-          <button className="px-4 py-2 rounded-full text-xs font-semibold text-emerald-900 hover:bg-white/70 transition-colors">
-            Sign In
-          </button>
+          {/* <button className="px-4 py-2 rounded-full text-xs font-semibold text-emerald-900 hover:bg-white/70 transition-colors">
+            
+          </button> */}
           <button className="group pl-4 pr-1.5 py-1.5 rounded-full bg-emerald-950 hover:bg-emerald-800 text-white text-xs font-semibold inline-flex items-center gap-2 transition-all duration-300 shadow-sm shadow-emerald-950/20">
-            List a Space
+            Sign In
             <span className="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center group-hover:rotate-45 transition-transform duration-300">
               <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={2.5} />
             </span>
