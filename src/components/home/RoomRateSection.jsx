@@ -10,7 +10,7 @@ const RoomRatesSection = () => {
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div>
           <p className="text-xs font-bold uppercase tracking-widest text-emerald-600">
-            {PROPERTY_STANDARD.area} · {LISTINGS.length} Identical Units
+            {PROPERTY_STANDARD.area} 
           </p>
           <h2 className="mt-1.5 text-3xl sm:text-4xl font-bold tracking-tight text-emerald-950">
             One rate, every{" "}

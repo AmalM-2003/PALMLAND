@@ -130,14 +130,14 @@ const HeroSection = () => {
               <span className="block text-emerald-700">Rooms</span>
             </h2>
             <hr className="my-3.5 border-emerald-950/15" />
-            <p className="text-xs sm:text-sm text-emerald-950/60 leading-relaxed">
+            <div className="text-xs sm:text-sm text-emerald-950/60 leading-relaxed">
               <p className="text-xs sm:text-sm text-emerald-950/60 leading-relaxed">
                 Every room on{" "}
                 <span className="font-semibold text-emerald-700">Prasnthi Inn</span> is
                 inspected in person for natural light, private locks, high-speed Wi-Fi, and
                 transparent monthly rent—no hidden fees or broker hassles.
               </p>
-            </p>
+            </div>
           </div>
         </div>
       </div>

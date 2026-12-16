@@ -1,15 +1,14 @@
 import React from "react";
 import {
   Leaf,
-  UserCheck,
-  Zap,
-  Sprout,
-  CalendarClock,
   Check,
   PhoneCall,
   ArrowUpRight,
 } from "lucide-react";
+
 import sidePlantImage from "../../assets/images/OIP (1).webp";
+import OWNER_PROMISES from "../../data/ownerPromises";
+import BUILDING_PERKS from "../../data/buildingPerks";
 
 const PLANT_BLEND_MASK = {
   maskImage:
@@ -18,36 +17,7 @@ const PLANT_BLEND_MASK = {
     "radial-gradient(ellipse 75% 75% at 50% 50%, black 45%, transparent 98%)",
 };
 
-const OWNER_PROMISES = [
-  {
-    icon: UserCheck,
-    title: "Direct Owner, 0% Brokerage",
-    desc: "Deal straight with the property owner—no agents, zero commission, and no hidden charges.",
-  },
-  {
-    icon: Sprout,
-    title: "Lush Botanical Living",
-    desc: "Surrounded by native plants and shaded verandas for cooler rooms and calm surroundings.",
-  },
-  {
-    icon: Zap,
-    title: "Uninterrupted Essentials",
-    desc: "Power backup, 24/7 clean water, and high-speed Wi-Fi actively maintained on-site.",
-  },
-  {
-    icon: CalendarClock,
-    title: "Flexible Monthly & Daily Stays",
-    desc: "Settle into a private monthly room or book a daily house room—extend anytime with a quick chat.",
-  },
-];
 
-const BOTANICAL_PERKS = [
-  "Shaded natural garden courtyard",
-  "Plant-lined common verandas",
-  "Fresh cross-ventilation & natural light",
-  "Quiet residential lane",
-  "Filtered water & 24/7 power backup",
-];
 
 const ExperienceSection = () => {
   return (
@@ -91,7 +61,7 @@ const ExperienceSection = () => {
                   <p className="mt-1.5 text-xs sm:text-sm text-emerald-950/65 leading-relaxed">
                     {desc}
                   </p>
-                </div>
+                </div> 
               ))}
             </div>
           </div>
@@ -119,7 +89,7 @@ const ExperienceSection = () => {
               </div>
 
               <ul className="space-y-2">
-                {BOTANICAL_PERKS.map((perk) => (
+                {BUILDING_PERKS.map((perk) => (
                   <li
                     key={perk}
                     className="flex items-center gap-2 text-xs sm:text-sm text-emerald-100/90"

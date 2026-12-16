@@ -6,6 +6,9 @@ import LoginModal from "./LoginModal";
 
 const INITIAL_LIMIT = 3;
 
+
+
+
 const GalleryTile = ({ item, onSelect, className = "" }) => (
   <article
     onClick={() => onSelect(item)}

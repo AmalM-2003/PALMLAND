@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import LIFESTYLE_TILES from "../../data/lifeStyleTiles";
 
+import { useNavigate } from "react-router-dom";
+
 const HangingVines = ({ className = "" }) => (
   <svg
     viewBox="0 0 180 210"
@@ -15,12 +17,30 @@ const HangingVines = ({ className = "" }) => (
       strokeWidth="1.6"
       strokeLinecap="round"
     />
-    <path d="M40 30 C22 24, 16 38, 30 46 C36 44, 40 38, 40 30 Z" fill="currentColor" />
-    <path d="M43 52 C62 46, 68 62, 54 68 C48 66, 44 60, 43 52 Z" fill="currentColor" />
-    <path d="M46 84 C26 80, 22 96, 36 102 C43 100, 46 92, 46 84 Z" fill="currentColor" />
-    <path d="M48 112 C68 108, 72 124, 58 130 C52 128, 48 120, 48 112 Z" fill="currentColor" />
-    <path d="M46 146 C28 144, 26 158, 38 164 C44 162, 46 154, 46 146 Z" fill="currentColor" />
-    <path d="M44 185 C36 198, 48 206, 52 194 C52 188, 48 186, 44 185 Z" fill="currentColor" />
+    <path
+      d="M40 30 C22 24, 16 38, 30 46 C36 44, 40 38, 40 30 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M43 52 C62 46, 68 62, 54 68 C48 66, 44 60, 43 52 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M46 84 C26 80, 22 96, 36 102 C43 100, 46 92, 46 84 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M48 112 C68 108, 72 124, 58 130 C52 128, 48 120, 48 112 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M46 146 C28 144, 26 158, 38 164 C44 162, 46 154, 46 146 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M44 185 C36 198, 48 206, 52 194 C52 188, 48 186, 44 185 Z"
+      fill="currentColor"
+    />
 
     <path
       d="M118 0 C124 44, 108 88, 120 142"
@@ -28,15 +48,29 @@ const HangingVines = ({ className = "" }) => (
       strokeWidth="1.5"
       strokeLinecap="round"
     />
-    <path d="M120 26 C138 22, 142 36, 128 42 C122 40, 120 34, 120 26 Z" fill="currentColor" />
-    <path d="M116 58 C98 54, 94 68, 108 74 C114 72, 116 64, 116 58 Z" fill="currentColor" />
-    <path d="M115 92 C134 88, 138 102, 124 108 C118 106, 115 98, 115 92 Z" fill="currentColor" />
-    <path d="M118 126 C104 132, 108 146, 120 142 C124 136, 122 130, 118 126 Z" fill="currentColor" />
+    <path
+      d="M120 26 C138 22, 142 36, 128 42 C122 40, 120 34, 120 26 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M116 58 C98 54, 94 68, 108 74 C114 72, 116 64, 116 58 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M115 92 C134 88, 138 102, 124 108 C118 106, 115 98, 115 92 Z"
+      fill="currentColor"
+    />
+    <path
+      d="M118 126 C104 132, 108 146, 120 142 C124 136, 122 130, 118 126 Z"
+      fill="currentColor"
+    />
   </svg>
 );
 
 const LifestyleCollections = () => {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  const navigate = useNavigate();
 
   return (
     <section
@@ -151,13 +185,16 @@ const LifestyleCollections = () => {
                     </div>
 
                     <div className="mt-6 pt-4 border-t border-emerald-950/10 flex items-center justify-between gap-3">
-                      <a
-                        href="#residences"
+                      <button
+                        onClick={() => {
+                          console.log("Navigating to /private-rooms");
+                          navigate("/private-rooms");
+                        }}
                         className="group inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors shadow-md shadow-emerald-600/20"
                       >
                         Explore {tile.name}
                         <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                      </a>
+                      </button>
                       <span className="text-xs font-medium text-emerald-950/45 hidden sm:inline">
                         {tile.note}
                       </span>
@@ -166,7 +203,7 @@ const LifestyleCollections = () => {
                 </div>
               );
             }
-            
+
             return (
               <button
                 key={tile.name}
