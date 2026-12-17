@@ -4,7 +4,7 @@ import CATEGORY_DETAILS from "../data/categoryDetails";
 import LISTINGS from "../data/homeListing";
 import Navbar from "../components/NavBar";
 import Footer from "../components/Footer";
-import RoomModal from "../components/home/RoomModal";
+import RoomModal from "../components/RoomModal";
 import CategoryHero from "../components/category/CategoryHero";
 import CategoryDetailsSection from "../components/category/CategoryDetailsSection";
 import CategoryRoomsGrid from "../components/category/CategoryRoomsGrid";

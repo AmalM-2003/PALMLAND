@@ -12,13 +12,15 @@ import Footer from "../components/Footer";
 
 const HomePage = () => {
   return (
-    <div className="min-h-screen bg-[#F2F5F3] text-[#0B0F0D] font-sans antialiased selection:bg-[#22E565] selection:text-[#0B0F0D]">
+   <div className="min-h-screen bg-transparent text-[#1F181A] flex flex-col">
       <Navbar />
-      <HeroSection />
-      <LifestyleCollections />
-      <RoomRateSection />
-      <RoomGallerySection />
-      <ExperienceSection />
+      <main className="flex-1">
+        <HeroSection />
+        <LifestyleCollections />
+        <RoomRateSection />
+        <RoomGallerySection />
+        <ExperienceSection />
+      </main>
       <Footer />
     </div>
   );
